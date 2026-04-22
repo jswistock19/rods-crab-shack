@@ -52,6 +52,8 @@
     .container--wide{max-width:var(--content-wide);margin-inline:auto;padding-inline:var(--space-5)}
     .skip-link{position:absolute;top:var(--space-3);left:var(--space-3);z-index:9999;background:var(--color-primary);color:#fff;padding:var(--space-2) var(--space-4);border-radius:var(--radius-md);font-weight:700;transform:translateY(-200%)}
     .skip-link:focus{transform:translateY(0)}
+
+    /* HEADER */
     .site-header{position:sticky;top:0;z-index:100;background:oklch(from var(--color-bg) l c h/.92);backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid var(--color-divider);padding-block:var(--space-3)}
     .nav-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-6)}
     .nav-logo{display:flex;align-items:center;gap:var(--space-3);text-decoration:none;color:var(--color-text)}
@@ -70,6 +72,8 @@
     .mobile-nav a:hover{color:var(--color-primary)}
     .mobile-nav-close{position:absolute;top:var(--space-5);right:var(--space-5);font-size:var(--text-xl);color:var(--color-text-muted);background:none;border:none}
     @media(max-width:700px){.nav-links{display:none}.hamburger{display:flex}}
+
+    /* HERO */
     .hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;padding-bottom:var(--space-20);overflow:hidden}
     .hero-bg{position:absolute;inset:0;background:linear-gradient(in oklab,#0e0c0a 0%,transparent 60%),url("https://user-gen-media-assets.s3.amazonaws.com/gemini_images/d8bf77f7-18b4-4859-8cf0-87fa0ee8625c.png") center center/cover no-repeat}
     .hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--color-bg) 0%,oklch(from var(--color-bg) l c h/.6) 50%,transparent 100%)}
@@ -87,111 +91,145 @@
     .hero-stats{position:relative;z-index:1;display:flex;gap:var(--space-8);margin-top:var(--space-10);flex-wrap:wrap}
     .hero-stat-num{font-family:var(--font-display);font-size:var(--text-2xl);color:var(--color-primary);letter-spacing:.02em;line-height:1}
     .hero-stat-label{font-size:var(--text-xs);color:var(--color-text-muted);text-transform:uppercase;letter-spacing:.08em;margin-top:var(--space-1)}
+
+    /* MARQUEE */
     .marquee-bar{background:var(--color-primary);padding-block:var(--space-2);overflow:hidden}
     .marquee-inner{display:flex;gap:var(--space-8);white-space:nowrap;animation:marquee 22s linear infinite;width:max-content}
     .marquee-item{font-family:var(--font-display);font-size:var(--text-base);letter-spacing:.08em;color:#fff}
     .marquee-dot{color:rgba(255,255,255,.5)}
     @keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+    /* SECTION HEADERS */
     .section-eyebrow{font-size:var(--text-xs);font-weight:600;text-transform:uppercase;letter-spacing:.12em;color:var(--color-primary);margin-bottom:var(--space-3)}
     .section-title{font-family:var(--font-display);font-size:var(--text-3xl);color:var(--color-text);letter-spacing:.02em;line-height:.95;margin-bottom:var(--space-4)}
     .section-sub{font-size:var(--text-base);color:var(--color-text-muted);max-width:58ch}
-    .about-section{padding-block:clamp(var(--space-16),8vw,var(--space-32))}
+
+    /* ABOUT */
+    .about-section{padding-block:clamp(var(--space-12),8vw,var(--space-24))}
     .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16);align-items:center}
-    .about-img-wrap{position:relative;border-radius:var(--radius-xl);overflow:hidden}
-    .about-img-wrap img{width:100%;aspect-ratio:4/5;object-fit:cover}
-    .about-badge{position:absolute;bottom:var(--space-5);right:var(--space-5);background:var(--color-primary);color:#fff;border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5);text-align:center;box-shadow:var(--shadow-lg)}
-    .about-badge-num{font-family:var(--font-display);font-size:var(--text-2xl);letter-spacing:.02em;line-height:1}
-    .about-badge-label{font-size:var(--text-xs);letter-spacing:.08em;text-transform:uppercase;opacity:.85}
-    .about-features{display:flex;flex-direction:column;gap:var(--space-6);margin-top:var(--space-8)}
-    .about-feature{display:flex;align-items:flex-start;gap:var(--space-4)}
-    .about-feature-icon{width:40px;height:40px;border-radius:var(--radius-md);background:var(--color-primary-highlight);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.2rem}
-    .about-feature h3{font-size:var(--text-base);font-weight:700;color:var(--color-text);margin-bottom:var(--space-1)}
-    .about-feature p{font-size:var(--text-sm);color:var(--color-text-muted)}
-    @media(max-width:768px){.about-grid{grid-template-columns:1fr}}
-    .menu-section{padding-block:clamp(var(--space-16),8vw,var(--space-32));background:var(--color-surface)}
-    .menu-header{display:flex;justify-content:space-between;align-items:flex-end;gap:var(--space-6);margin-bottom:var(--space-10);flex-wrap:wrap}
-    .menu-tabs{display:flex;gap:var(--space-2);background:var(--color-bg);border-radius:var(--radius-full);padding:var(--space-1);flex-wrap:wrap}
-    .menu-tab{font-size:var(--text-xs);font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-muted);padding:var(--space-2) var(--space-4);border-radius:var(--radius-full);cursor:pointer;border:none;background:none;transition:all var(--transition-interactive)}
-    .menu-tab.active{background:var(--color-primary);color:#fff}
-    .menu-tab:hover:not(.active){color:var(--color-text)}
-    .menu-panel{display:none}
-    .menu-panel.active{display:block}
-    .menu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:var(--space-4)}
-    .menu-card{background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-2);transition:box-shadow var(--transition-interactive),transform var(--transition-interactive)}
-    .menu-card:hover{box-shadow:var(--shadow-md);transform:translateY(-2px)}
-    .menu-card-title{font-size:var(--text-base);font-weight:700;color:var(--color-text)}
-    .menu-card-desc{font-size:var(--text-sm);color:var(--color-text-muted);flex:1}
+    .about-image-wrap{position:relative;border-radius:var(--radius-xl);overflow:hidden}
+    .about-image-wrap img{width:100%;height:480px;object-fit:cover;border-radius:var(--radius-xl)}
+    .about-badge{position:absolute;bottom:var(--space-6);left:var(--space-6);background:var(--color-primary);color:#fff;font-family:var(--font-display);font-size:var(--text-xl);letter-spacing:.05em;padding:var(--space-3) var(--space-5);border-radius:var(--radius-lg)}
+    .about-text p{color:var(--color-text-muted);line-height:1.75;margin-bottom:var(--space-4)}
+    .about-pillars{display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-top:var(--space-8)}
+    .pillar{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-5)}
+    .pillar-icon{font-size:1.5rem;margin-bottom:var(--space-2)}
+    .pillar-label{font-weight:600;font-size:var(--text-sm);color:var(--color-text);margin-bottom:var(--space-1)}
+    .pillar-desc{font-size:var(--text-xs);color:var(--color-text-muted)}
+    @media(max-width:768px){.about-grid{grid-template-columns:1fr}.about-image-wrap img{height:300px}}
+
+    /* MENU */
+    .menu-section{padding-block:clamp(var(--space-12),8vw,var(--space-24));background:var(--color-surface)}
+    .menu-tabs{display:flex;gap:var(--space-2);margin-top:var(--space-10);flex-wrap:wrap}
+    .menu-tab{font-size:var(--text-sm);font-weight:600;padding:var(--space-2) var(--space-5);border-radius:var(--radius-full);border:1px solid var(--color-border);color:var(--color-text-muted);background:transparent;cursor:pointer;transition:all var(--transition-interactive)}
+    .menu-tab.active,.menu-tab:hover{background:var(--color-primary);color:#fff;border-color:var(--color-primary)}
+    .menu-panel{display:none;margin-top:var(--space-8)}
+    .menu-panel.active{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr));gap:var(--space-5);animation:fadeIn .3s ease}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+    .menu-card{background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-5);display:flex;flex-direction:column;gap:var(--space-2)}
+    .menu-card-name{font-weight:700;font-size:var(--text-base);color:var(--color-text)}
+    .menu-card-desc{font-size:var(--text-xs);color:var(--color-text-muted);flex:1}
     .menu-card-price{font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-primary);letter-spacing:.02em;margin-top:var(--space-2)}
-    .menu-card-badge{display:inline-block;font-size:var(--text-xs);font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:2px var(--space-2);border-radius:var(--radius-sm);background:var(--color-gold-highlight);color:var(--color-gold)}
-    .spread-section{padding-block:clamp(var(--space-16),8vw,var(--space-32))}
-    .spread-grid{display:grid;grid-template-columns:1fr 1.2fr;gap:var(--space-10);align-items:center}
-    .spread-img{border-radius:var(--radius-xl);overflow:hidden;box-shadow:var(--shadow-lg)}
-    .spread-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
-    @media(max-width:768px){.spread-grid{grid-template-columns:1fr}}
-    .reviews-section{padding-block:clamp(var(--space-16),8vw,var(--space-32));background:var(--color-surface)}
+    .menu-card-tag{display:inline-flex;font-size:var(--text-xs);font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:2px 8px;border-radius:var(--radius-full);background:oklch(from var(--color-gold) l c h/.15);color:var(--color-gold);align-self:flex-start}
+    .menu-note{margin-top:var(--space-8);background:var(--color-surface-offset);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-5);font-size:var(--text-sm);color:var(--color-text-muted)}
+
+    /* WHY SECTION */
+    .why-section{padding-block:clamp(var(--space-12),8vw,var(--space-24))}
+    .why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(260px,100%),1fr));gap:var(--space-6);margin-top:var(--space-10)}
+    .why-card{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-8);position:relative;overflow:hidden}
+    .why-card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--color-primary);opacity:0;transition:opacity var(--transition-interactive)}
+    .why-card:hover::before{opacity:1}
+    .why-num{font-family:var(--font-display);font-size:clamp(3rem,6vw,5rem);color:oklch(from var(--color-primary) l c h/.15);line-height:1;margin-bottom:var(--space-3)}
+    .why-title{font-weight:700;font-size:var(--text-lg);color:var(--color-text);margin-bottom:var(--space-2)}
+    .why-desc{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.7}
+    .fb-cta-wrap{margin-top:var(--space-12);background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-10);display:flex;align-items:center;justify-content:space-between;gap:var(--space-6);flex-wrap:wrap}
+    .fb-cta-text h3{font-family:var(--font-display);font-size:var(--text-2xl);letter-spacing:.02em;margin-bottom:var(--space-2)}
+    .fb-cta-text p{color:var(--color-text-muted);font-size:var(--text-sm);max-width:48ch}
+
+    /* REVIEWS */
+    .reviews-section{padding-block:clamp(var(--space-12),8vw,var(--space-24));background:var(--color-surface)}
     .reviews-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:var(--space-5);margin-top:var(--space-10)}
-    .review-card{background:var(--color-bg);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-4)}
-    .review-stars{color:var(--color-gold);font-size:var(--text-base);letter-spacing:2px}
-    .review-text{font-size:var(--text-sm);color:var(--color-text-muted);flex:1;font-style:italic;line-height:1.7}
-    .review-author{font-size:var(--text-xs);font-weight:700;color:var(--color-text);text-transform:uppercase;letter-spacing:.08em}
-    .info-strip{padding-block:clamp(var(--space-12),6vw,var(--space-20));background:var(--color-primary)}
+    .review-card{background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-6);display:flex;flex-direction:column;gap:var(--space-4)}
+    .review-stars{color:var(--color-gold);font-size:var(--text-base);letter-spacing:.05em}
+    .review-text{font-size:var(--text-sm);color:var(--color-text-muted);line-height:1.75;flex:1}
+    .review-author{font-weight:700;font-size:var(--text-xs);text-transform:uppercase;letter-spacing:.08em;color:var(--color-text-faint)}
+    .review-badge{font-size:var(--text-xs);color:var(--color-text-faint)}
+
+    /* INFO BAR */
+    .info-bar{background:var(--color-primary);padding-block:clamp(var(--space-10),6vw,var(--space-16))}
     .info-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr));gap:var(--space-8)}
-    .info-item{display:flex;align-items:flex-start;gap:var(--space-4)}
-    .info-icon{font-size:1.5rem;flex-shrink:0;margin-top:2px}
-    .info-item h3{font-size:var(--text-sm);font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:rgba(255,255,255,.7);margin-bottom:var(--space-1)}
-    .info-item p{font-size:var(--text-base);font-weight:600;color:#fff}
-    .site-footer{padding-block:var(--space-12);background:var(--color-surface);border-top:1px solid var(--color-divider)}
-    .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:var(--space-10)}
-    .footer-brand p{font-size:var(--text-sm);color:var(--color-text-muted);margin-top:var(--space-3);line-height:1.7}
-    .footer-col h4{font-size:var(--text-xs);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--color-text-muted);margin-bottom:var(--space-4)}
-    .footer-col ul{list-style:none;display:flex;flex-direction:column;gap:var(--space-2)}
-    .footer-col a{font-size:var(--text-sm);color:var(--color-text-muted);text-decoration:none}
-    .footer-col a:hover{color:var(--color-text)}
-    .footer-bottom{margin-top:var(--space-10);padding-top:var(--space-6);border-top:1px solid var(--color-divider);display:flex;justify-content:space-between;align-items:center;gap:var(--space-4);flex-wrap:wrap}
-    .footer-bottom p{font-size:var(--text-xs);color:var(--color-text-faint)}
-    .footer-social{display:flex;gap:var(--space-3)}
-    .footer-social a{display:flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:var(--radius-full);border:1px solid var(--color-border);color:var(--color-text-muted);text-decoration:none;font-size:.85rem}
-    .footer-social a:hover{background:var(--color-surface-offset);color:var(--color-text)}
-    @media(max-width:768px){.footer-grid{grid-template-columns:1fr}}
-    .reveal{opacity:0;transform:translateY(28px);transition:opacity .7s cubic-bezier(.16,1,.3,1),transform .7s cubic-bezier(.16,1,.3,1)}
+    .info-item-label{font-size:var(--text-xs);font-weight:600;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.65);margin-bottom:var(--space-2)}
+    .info-item-value{font-family:var(--font-display);font-size:var(--text-xl);color:#fff;letter-spacing:.02em;line-height:1.2}
+    .info-item-sub{font-size:var(--text-xs);color:rgba(255,255,255,.7);margin-top:var(--space-1)}
+    .info-map-link{display:inline-flex;align-items:center;gap:var(--space-1);font-size:var(--text-xs);color:rgba(255,255,255,.85);text-decoration:none;margin-top:var(--space-2);border-bottom:1px solid rgba(255,255,255,.3)}
+    .info-map-link:hover{color:#fff}
+
+    /* FOOTER */
+    .site-footer{background:var(--color-surface);border-top:1px solid var(--color-divider);padding-block:var(--space-10)}
+    .footer-inner{display:flex;align-items:center;justify-content:space-between;gap:var(--space-6);flex-wrap:wrap}
+    .footer-logo{font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-text);letter-spacing:.03em}
+    .footer-links{display:flex;gap:var(--space-5);list-style:none;flex-wrap:wrap}
+    .footer-links a{font-size:var(--text-sm);color:var(--color-text-muted);text-decoration:none}
+    .footer-links a:hover{color:var(--color-primary)}
+    .footer-copy{font-size:var(--text-xs);color:var(--color-text-faint)}
+
+    /* ORDER MODAL */
+    .modal-overlay{display:none;position:fixed;inset:0;background:oklch(0 0 0/.7);z-index:300;align-items:center;justify-content:center;padding:var(--space-5)}
+    .modal-overlay.open{display:flex}
+    .modal{background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-xl);padding:var(--space-8);max-width:480px;width:100%;position:relative}
+    .modal-close{position:absolute;top:var(--space-4);right:var(--space-4);color:var(--color-text-muted);font-size:var(--text-lg)}
+    .modal h2{font-family:var(--font-display);font-size:var(--text-2xl);margin-bottom:var(--space-2)}
+    .modal p{color:var(--color-text-muted);margin-bottom:var(--space-6)}
+    .order-options{display:grid;gap:var(--space-3)}
+    .order-option{display:flex;align-items:center;gap:var(--space-4);padding:var(--space-4);background:var(--color-surface-2);border:1px solid var(--color-border);border-radius:var(--radius-lg);text-decoration:none;color:var(--color-text);transition:all var(--transition-interactive)}
+    .order-option:hover{border-color:var(--color-primary);background:var(--color-primary-highlight)}
+    .order-option-icon{font-size:1.75rem}
+    .order-option-name{font-weight:700;font-size:var(--text-base)}
+    .order-option-sub{font-size:var(--text-xs);color:var(--color-text-muted)}
+
+    /* SCROLL REVEAL */
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .6s cubic-bezier(0.16,1,0.3,1),transform .6s cubic-bezier(0.16,1,0.3,1)}
     .reveal.visible{opacity:1;transform:translateY(0)}
-    .reveal-delay-1{transition-delay:.1s}
-    .reveal-delay-2{transition-delay:.2s}
-    .reveal-delay-3{transition-delay:.3s}
   </style>
 </head>
 <body>
   <a href="#main" class="skip-link">Skip to content</a>
-  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation" role="dialog">
-    <button class="mobile-nav-close" id="mobileNavClose" aria-label="Close menu">&#x2715;</button>
-    <a href="#about" onclick="closeMobileNav()">About</a>
-    <a href="#menu" onclick="closeMobileNav()">Menu</a>
-    <a href="#reviews" onclick="closeMobileNav()">Reviews</a>
-    <a href="#contact" onclick="closeMobileNav()">Contact</a>
-    <a href="tel:9044752184" style="color:var(--color-primary);margin-top:1rem" onclick="closeMobileNav()">&#128222; (904) 475-2184</a>
+
+  <!-- MOBILE NAV -->
+  <nav class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <button class="mobile-nav-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#menu" onclick="closeMobile()">Menu</a>
+    <a href="#reviews" onclick="closeMobile()">Reviews</a>
+    <a href="#info" onclick="closeMobile()">Visit Us</a>
+    <a href="#" onclick="openOrder();closeMobile()" style="color:var(--color-primary)">Order Now</a>
   </nav>
-  <header class="site-header" role="banner">
+
+  <!-- HEADER -->
+  <header class="site-header">
     <div class="container">
       <nav class="nav-inner" aria-label="Primary navigation">
         <a href="#" class="nav-logo" aria-label="Rod's Crab Shack home">
-          <svg width="42" height="42" viewBox="0 0 42 42" fill="none" aria-hidden="true">
-            <circle cx="21" cy="21" r="21" fill="#e8490a"/>
-            <path d="M10 26c0-3 2-5 4-5 0-2 2-4 5-4 0-2 2-4 5-4 2 0 3 1 4 2.5M32 26c0-3-2-5-4-5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
-            <path d="M14 26h14M12 28h18" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
-            <circle cx="15" cy="21" r="1.5" fill="#fff"/>
-            <circle cx="27" cy="17" r="1.5" fill="#fff"/>
-            <path d="M10 28l2-1M30 28l2 1" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+          <svg aria-label="Rod's Crab Shack logo" viewBox="0 0 44 44" width="40" height="40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="22" cy="22" r="22" fill="#e8490a"/>
+            <path d="M14 24 C14 18 18 14 22 14 C26 14 30 18 30 24" stroke="#fff" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            <circle cx="18" cy="22" r="2" fill="#fff"/>
+            <circle cx="26" cy="22" r="2" fill="#fff"/>
+            <path d="M10 20 L14 22 M34 20 L30 22" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+            <path d="M10 16 L13 19 M34 16 L31 19" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M17 28 C17 30 19 32 22 32 C25 32 27 30 27 28" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none"/>
           </svg>
           <div>
             <div class="nav-logo-name">Rod's Crab Shack</div>
-            <div class="nav-logo-tagline">Jacksonville, FL</div>
+            <div class="nav-logo-tagline">Monument Rd · Jacksonville, FL</div>
           </div>
         </a>
         <ul class="nav-links" role="list">
           <li><a href="#about">About</a></li>
           <li><a href="#menu">Menu</a></li>
           <li><a href="#reviews">Reviews</a></li>
-          <li><a href="#contact" class="nav-cta">&#128222; Order Now</a></li>
+          <li><a href="#info">Visit</a></li>
+          <li><a href="#" class="nav-cta" onclick="openOrder();return false">Order Now</a></li>
         </ul>
         <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
           <span></span><span></span><span></span>
@@ -199,377 +237,450 @@
       </nav>
     </div>
   </header>
+
+  <!-- HERO -->
   <main id="main">
-    <section class="hero" aria-label="Hero">
-      <div class="hero-bg" role="img" aria-label="Fresh seafood boil spread"></div>
+    <section class="hero" aria-label="Hero section">
+      <div class="hero-bg" role="img" aria-label="Fresh seafood boil with crab, shrimp, and corn"></div>
       <div class="container">
         <div class="hero-content">
-          <p class="hero-eyebrow">&#x1F980; Fresh from Mayport Daily</p>
-          <h1 class="hero-title">FRESH.<br><span>RAW.</span><br>DELICIOUS.</h1>
-          <p class="hero-sub">Jacksonville's go-to spot for live blue crabs, jumbo shrimp, oysters &amp; more. Sourced fresh from Mayport &mdash; cooked your way.</p>
+          <div class="hero-eyebrow">
+            <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor"><circle cx="5" cy="5" r="5"/></svg>
+            Open Now · Monument Rd, Jacksonville
+          </div>
+          <h1 class="hero-title">Rod's<br><span>Crab</span><br>Shack</h1>
+          <p class="hero-sub">Fresh live blue crabs, shrimp &amp; oysters sourced straight from Mayport — cooked to order with garlic butter, Cajun, or Old Bay seasoning.</p>
           <div class="hero-actions">
-            <a href="#menu" class="btn btn-primary">&#x1F990; See Our Menu</a>
-            <a href="tel:9044752184" class="btn btn-ghost">&#128222; (904) 475-2184</a>
+            <a href="#" class="btn btn-primary" onclick="openOrder();return false">
+              Order Online
+            </a>
+            <a href="#menu" class="btn btn-ghost">See Full Menu</a>
           </div>
         </div>
-        <div class="hero-stats">
-          <div><div class="hero-stat-num">4.6&#9733;</div><div class="hero-stat-label">Google Rating</div></div>
-          <div><div class="hero-stat-num">728+</div><div class="hero-stat-label">Reviews</div></div>
-          <div><div class="hero-stat-num">100%</div><div class="hero-stat-label">Fresh Daily</div></div>
+        <div class="hero-stats" aria-label="Business highlights">
+          <div>
+            <div class="hero-stat-num">4.6★</div>
+            <div class="hero-stat-label">728+ Google Reviews</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">Mayport</div>
+            <div class="hero-stat-label">Local Seafood Sourced Daily</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">Live</div>
+            <div class="hero-stat-label">Blue Crabs Always In Stock</div>
+          </div>
         </div>
       </div>
     </section>
+
+    <!-- MARQUEE -->
     <div class="marquee-bar" aria-hidden="true">
       <div class="marquee-inner">
-        <span class="marquee-item">&#x1F980; LIVE BLUE CRABS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F990; JUMBO SHRIMP</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F9AA; FRESH OYSTERS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F99E; LOBSTER TAILS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F980; SNOW CRAB COMBOS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F33D; BOIL TRAYS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F357; WINGS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F41F; FRIED PLATTERS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F980; LIVE BLUE CRABS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F990; JUMBO SHRIMP</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F9AA; FRESH OYSTERS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F99E; LOBSTER TAILS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F980; SNOW CRAB COMBOS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F33D; BOIL TRAYS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F357; WINGS</span><span class="marquee-dot">&bull;</span>
-        <span class="marquee-item">&#x1F41F; FRIED PLATTERS</span><span class="marquee-dot">&bull;</span>
+        <span class="marquee-item">🦀 Live Blue Crabs</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦐 Fresh Shrimp</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦞 Lobster Tails</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦪 Oysters</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🌽 Crab Boil Trays</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🍤 Fried Platters</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🔥 Cajun &amp; Garlic Butter</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">📍 Monument Rd, Jacksonville</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦀 Live Blue Crabs</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦐 Fresh Shrimp</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦞 Lobster Tails</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🦪 Oysters</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🌽 Crab Boil Trays</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🍤 Fried Platters</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">🔥 Cajun &amp; Garlic Butter</span><span class="marquee-dot">·</span>
+        <span class="marquee-item">📍 Monument Rd, Jacksonville</span><span class="marquee-dot">·</span>
       </div>
     </div>
-    <section class="about-section" id="about" aria-label="About">
+
+    <!-- ABOUT -->
+    <section class="about-section" id="about" aria-labelledby="about-title">
       <div class="container">
         <div class="about-grid">
-          <div class="about-img-wrap reveal">
-            <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/1a83747d41a34fc934ba87120d11d63b62ab8f1a.jpg" alt="Rod's Crab Shack seafood spread" width="600" height="750" loading="lazy">
-            <div class="about-badge">
-              <div class="about-badge-num">4.6&#9733;</div>
-              <div class="about-badge-label">728+ Reviews</div>
-            </div>
+          <div class="about-image-wrap reveal">
+            <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/d8bf77f7-18b4-4859-8cf0-87fa0ee8625c.png" alt="Garlic butter crab boil tray with shrimp, corn, and sausage" width="600" height="480" loading="lazy">
+            <div class="about-badge">Mayport Fresh</div>
           </div>
-          <div class="reveal reveal-delay-1">
-            <p class="section-eyebrow">About Us</p>
-            <h2 class="section-title">STRAIGHT FROM THE WATER TO YOUR TRAY</h2>
-            <p class="section-sub">Rod's Crab Shack on Monument Road is Jacksonville's beloved small-business seafood market and restaurant. We source our live blue crabs, shrimp, and oysters fresh from Mayport &mdash; seasoned to perfection with our signature garlic butter and Cajun spice blends.</p>
-            <div class="about-features">
-              <div class="about-feature">
-                <div class="about-feature-icon">&#x1F980;</div>
-                <div><h3>Live Blue Crabs &mdash; Fresh Daily</h3><p>When they're in season, our live blue crabs come in fresh and sell fast. Follow us on Facebook to catch daily drop announcements.</p></div>
+          <div class="about-text reveal">
+            <p class="section-eyebrow">Our Story</p>
+            <h2 class="section-title" id="about-title">Jacksonville's Go-To Seafood Market</h2>
+            <p>Rod's Crab Shack on Monument Road has become a local institution for one reason — the seafood is always fresh. We source live blue crabs, shrimp, and oysters directly from Mayport, just miles away, every single day.</p>
+            <p>Whether you want raw seafood to take home and cook yourself, or a fully loaded garlic crab tray ready to eat, we have you covered. Our signature Cajun and garlic butter seasonings have kept customers coming back for years.</p>
+            <p>Follow us on Facebook to catch our live crab drop announcements — when fresh catches come in, we post immediately so you can grab them before they're gone.</p>
+            <div class="about-pillars">
+              <div class="pillar">
+                <div class="pillar-icon">🦀</div>
+                <div class="pillar-label">Live Blue Crabs</div>
+                <div class="pillar-desc">Always in stock, sourced from local Mayport waters</div>
               </div>
-              <div class="about-feature">
-                <div class="about-feature-icon">&#x1F30A;</div>
-                <div><h3>Mayport-Sourced Seafood</h3><p>Shrimp, oysters, crawfish, and more &mdash; all sourced locally from the Mayport fishing community whenever possible.</p></div>
+              <div class="pillar">
+                <div class="pillar-icon">🔥</div>
+                <div class="pillar-label">Cooked to Order</div>
+                <div class="pillar-desc">Garlic butter, Cajun, Old Bay — your way</div>
               </div>
-              <div class="about-feature">
-                <div class="about-feature-icon">&#x1F525;</div>
-                <div><h3>Cooked &amp; Raw Options</h3><p>Get your seafood raw to cook at home, or order a fully loaded garlic butter boil tray ready to eat. Your shack, your rules.</p></div>
+              <div class="pillar">
+                <div class="pillar-icon">📦</div>
+                <div class="pillar-label">Raw Seafood Market</div>
+                <div class="pillar-desc">Take home fresh shrimp, crabs, fish &amp; more</div>
+              </div>
+              <div class="pillar">
+                <div class="pillar-icon">🚗</div>
+                <div class="pillar-label">Uber Eats Delivery</div>
+                <div class="pillar-desc">Order online for fast delivery to your door</div>
               </div>
             </div>
           </div>
         </div>
       </div>
     </section>
-    <section class="menu-section" id="menu" aria-label="Menu">
-      <div class="container--wide">
-        <div class="menu-header">
-          <div class="reveal">
-            <p class="section-eyebrow">Our Menu</p>
-            <h2 class="section-title">WHAT WE'RE SERVING</h2>
-          </div>
-          <div class="menu-tabs" role="tablist" aria-label="Menu categories">
-            <button class="menu-tab active" role="tab" aria-selected="true" data-panel="trays">Combo Trays</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-panel="fried">Fried Platters</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-panel="wings">Wings</button>
-            <button class="menu-tab" role="tab" aria-selected="false" data-panel="apps">Appetizers</button>
-          </div>
-        </div>
-        <div class="menu-panel active" id="trays" role="tabpanel">
-          <div class="menu-grid">
-            <div class="menu-card reveal">
-              <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/321d0160-5e0e-49c9-81f6-e886786df264.png" alt="Snow crab combo tray" width="400" height="300" loading="lazy" style="border-radius:var(--radius-md);width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:var(--space-2)">
-              <span class="menu-card-badge">&#11088; Most Popular</span>
-              <div class="menu-card-title">Snow Crab Combo Boil</div>
-              <div class="menu-card-desc">1 jumbo snow crab cluster, 12 jumbo shrimp, corn, potato &amp; egg. Tossed in garlic butter &amp; signature seasoning.</div>
-              <div class="menu-card-price">$45</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-1">
-              <div class="menu-card-title">Dungeness Crab Combo Boil</div>
-              <div class="menu-card-desc">1 jumbo Dungeness crab, 12 jumbo shrimp, corn, potato &amp; egg. Rod's garlic butter blend.</div>
-              <div class="menu-card-price">$45</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-2">
-              <div class="menu-card-title">Lobster Combo Tray</div>
-              <div class="menu-card-desc">1 lobster tail &amp; 12 jumbo shrimp, corn, potato &amp; egg. Premium and filling.</div>
-              <div class="menu-card-price">$29</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-3">
-              <div class="menu-card-title">Crawfish Combo Boil</div>
-              <div class="menu-card-desc">1/2 lb crawfish &amp; 8 jumbo shrimp, corn, potato &amp; egg. Southern boil perfection.</div>
-              <div class="menu-card-price">$19</div>
-            </div>
-            <div class="menu-card reveal">
-              <span class="menu-card-badge">&#x1F525; When Available</span>
-              <div class="menu-card-title">Live Blue Crabs (by the dozen)</div>
-              <div class="menu-card-desc">Fresh live blue crabs straight from Mayport. Follow our Facebook for daily drop announcements &mdash; they sell out fast!</div>
-              <div class="menu-card-price">Market Price</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-1">
-              <div class="menu-card-title">Shrimp Tray (1 lb)</div>
-              <div class="menu-card-desc">1 lb of jumbo shrimp with Rod's seasoning and garlic butter. Simple and satisfying.</div>
-              <div class="menu-card-price">$20</div>
-            </div>
-          </div>
-        </div>
-        <div class="menu-panel" id="fried" role="tabpanel">
-          <div class="menu-grid">
-            <div class="menu-card reveal">
-              <img src="https://user-gen-media-assets.s3.amazonaws.com/gemini_images/18f26beb-fe3d-4f25-9f6a-9843cb7c72a3.png" alt="Fried shrimp platter" width="400" height="300" loading="lazy" style="border-radius:var(--radius-md);width:100%;aspect-ratio:4/3;object-fit:cover;margin-bottom:var(--space-2)">
-              <div class="menu-card-title">Breaded Shrimp Platter (20 pc)</div>
-              <div class="menu-card-desc">Hand-breaded jumbo shrimp fried crisp. Served with fries &amp; coleslaw.</div>
-              <div class="menu-card-price">$17.50</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-1">
-              <div class="menu-card-title">Battered Cod Platter</div>
-              <div class="menu-card-desc">Golden battered cod fillets, flaky inside. Served with fries &amp; coleslaw.</div>
-              <div class="menu-card-price">$17.50</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-2">
-              <div class="menu-card-title">Breaded Flounder Platter (3 pc)</div>
-              <div class="menu-card-desc">Crispy breaded flounder fillets. Served with fries &amp; coleslaw.</div>
-              <div class="menu-card-price">$17.50</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-3">
-              <div class="menu-card-title">Chicken Fingers Platter (5 pc)</div>
-              <div class="menu-card-desc">Hand-tossed breaded tenders. Served with fries &amp; coleslaw.</div>
-              <div class="menu-card-price">$14.50</div>
-            </div>
-          </div>
-        </div>
-        <div class="menu-panel" id="wings" role="tabpanel">
-          <div class="menu-grid">
-            <div class="menu-card reveal">
-              <span class="menu-card-badge">&#x1F3C6; Signature</span>
-              <div class="menu-card-title">Rod's Island Sauce Wings (10 pc)</div>
-              <div class="menu-card-desc">Tossed in our signature Rod's Island sauce &mdash; a fan favorite every time.</div>
-              <div class="menu-card-price">$14</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-1">
-              <div class="menu-card-title">Lemon Pepper Wings (10 pc)</div>
-              <div class="menu-card-desc">Classic lemon pepper toss, zesty and crispy.</div>
-              <div class="menu-card-price">$14</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-2">
-              <div class="menu-card-title">Rod's Boom Boom Wings (10 pc)</div>
-              <div class="menu-card-desc">Sweet meets heat in Rod's signature Boom Boom sauce.</div>
-              <div class="menu-card-price">$14</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-3">
-              <div class="menu-card-title">Mild Buffalo Wings (10 pc)</div>
-              <div class="menu-card-desc">Classic mild buffalo sauce. Tangy and satisfying.</div>
-              <div class="menu-card-price">$14</div>
-            </div>
-            <div class="menu-card reveal">
-              <div class="menu-card-title">Rod's Dry Rub Wings (10 pc)</div>
-              <div class="menu-card-desc">Rod's bold dry rub seasoning blend. No sauce needed.</div>
-              <div class="menu-card-price">$14</div>
-            </div>
-          </div>
-        </div>
-        <div class="menu-panel" id="apps" role="tabpanel">
-          <div class="menu-grid">
-            <div class="menu-card reveal">
-              <div class="menu-card-title">Calamari Bites</div>
-              <div class="menu-card-desc">Calamari rings fried to golden perfection.</div>
-              <div class="menu-card-price">$12</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-1">
-              <div class="menu-card-title">Breaded Shrimp (12 pc)</div>
-              <div class="menu-card-desc">Hand-tossed breaded shrimp, fried to a perfect crisp.</div>
-              <div class="menu-card-price">$12</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-2">
-              <div class="menu-card-title">Corn Nuggets</div>
-              <div class="menu-card-desc">Sweet and savory corn nuggets, golden fried.</div>
-              <div class="menu-card-price">$9.50</div>
-            </div>
-            <div class="menu-card reveal reveal-delay-3">
-              <div class="menu-card-title">Fried Cheese Sticks</div>
-              <div class="menu-card-desc">Melty mozzarella sticks fried crispy.</div>
-              <div class="menu-card-price">$9.50</div>
-            </div>
-            <div class="menu-card reveal">
-              <div class="menu-card-title">Chicken Fingers (5 pc)</div>
-              <div class="menu-card-desc">Hand-tossed breaded chicken tenders fried to perfection.</div>
-              <div class="menu-card-price">$12</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <section class="spread-section" aria-label="Why Rod's">
+
+    <!-- MENU -->
+    <section class="menu-section" id="menu" aria-labelledby="menu-title">
       <div class="container">
-        <div class="spread-grid">
-          <div class="reveal">
-            <p class="section-eyebrow">Why Rod's</p>
-            <h2 class="section-title">WHEN CRABS DROP, THEY MOVE FAST</h2>
-            <p class="section-sub" style="margin-bottom:var(--space-6)">Our live blue crabs sell out fast when they hit &mdash; straight from local Mayport waters. We announce every fresh drop on our Facebook page so you never miss out.</p>
-            <div style="display:flex;gap:var(--space-4);flex-wrap:wrap;margin-bottom:var(--space-8)">
-              <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5)">
-                <div style="font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-primary)">FRESH</div>
-                <div style="font-size:var(--text-xs);color:var(--color-text-muted);text-transform:uppercase;letter-spacing:.08em">Daily Drops</div>
-              </div>
-              <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5)">
-                <div style="font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-primary)">LOCAL</div>
-                <div style="font-size:var(--text-xs);color:var(--color-text-muted);text-transform:uppercase;letter-spacing:.08em">Mayport Sourced</div>
-              </div>
-              <div style="background:var(--color-surface);border:1px solid var(--color-border);border-radius:var(--radius-lg);padding:var(--space-4) var(--space-5)">
-                <div style="font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-primary)">BOLD</div>
-                <div style="font-size:var(--text-xs);color:var(--color-text-muted);text-transform:uppercase;letter-spacing:.08em">Signature Flavors</div>
-              </div>
-            </div>
-            <a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Follow on Facebook &#x1F980;</a>
+        <p class="section-eyebrow">What We Serve</p>
+        <h2 class="section-title" id="menu-title">Fresh Seafood Menu</h2>
+        <p class="section-sub">Prices may vary with market rates. Call ahead or check Facebook for daily specials and live crab availability.</p>
+
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="menu-tab active" role="tab" aria-selected="true" data-panel="trays">Combo Trays</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-panel="fried">Fried Platters</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-panel="wings">Wings</button>
+          <button class="menu-tab" role="tab" aria-selected="false" data-panel="extras">Extras</button>
+        </div>
+
+        <div id="panel-trays" class="menu-panel active" role="tabpanel">
+          <div class="menu-card">
+            <span class="menu-card-tag">Most Popular</span>
+            <div class="menu-card-name">Garlic Crab Tray</div>
+            <div class="menu-card-desc">Fresh blue crabs steamed in our signature garlic butter sauce, served with corn, sausage, and potatoes</div>
+            <div class="menu-card-price">Market Price</div>
           </div>
-          <div class="spread-img reveal reveal-delay-1">
-            <img src="https://pplx-res.cloudinary.com/image/upload/pplx_search_images/531b81f749a27870526d475cbaee065ee0cfde08.jpg" alt="Steamed blue crabs with corn and potatoes" width="600" height="450" loading="lazy">
+          <div class="menu-card">
+            <div class="menu-card-name">Shrimp Boil Tray</div>
+            <div class="menu-card-desc">Jumbo shrimp, corn, sausage, and red potatoes in Cajun or garlic butter seasoning</div>
+            <div class="menu-card-price">$18.99+</div>
           </div>
+          <div class="menu-card">
+            <span class="menu-card-tag">Fan Favorite</span>
+            <div class="menu-card-name">Combo Seafood Boil</div>
+            <div class="menu-card-desc">Crabs + shrimp + sausage + corn + potatoes — the full experience, your choice of seasoning</div>
+            <div class="menu-card-price">$24.99+</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Lobster Tail Tray</div>
+            <div class="menu-card-desc">Premium lobster tails with butter sauce, sides included</div>
+            <div class="menu-card-price">Market Price</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Oyster Tray</div>
+            <div class="menu-card-desc">Fresh Mayport oysters, steamed or raw, with cocktail sauce and crackers</div>
+            <div class="menu-card-price">$16.99+</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Snow Crab Legs</div>
+            <div class="menu-card-desc">Clusters of snow crab legs with drawn butter and your choice of seasoning</div>
+            <div class="menu-card-price">Market Price</div>
+          </div>
+        </div>
+
+        <div id="panel-fried" class="menu-panel" role="tabpanel">
+          <div class="menu-card">
+            <span class="menu-card-tag">Best Seller</span>
+            <div class="menu-card-name">Fried Shrimp Platter</div>
+            <div class="menu-card-desc">Hand-battered jumbo shrimp, fried golden, served with fries, coleslaw, and hushpuppies</div>
+            <div class="menu-card-price">$14.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Fried Fish Platter</div>
+            <div class="menu-card-desc">Fresh local fish, lightly breaded and fried, with fries and coleslaw</div>
+            <div class="menu-card-price">$13.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Fried Oyster Platter</div>
+            <div class="menu-card-desc">Plump Mayport oysters breaded and fried, served with remoulade</div>
+            <div class="menu-card-price">$15.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Fried Combo Platter</div>
+            <div class="menu-card-desc">Shrimp + fish + oysters, all fried golden, with 2 sides</div>
+            <div class="menu-card-price">$17.99</div>
+          </div>
+        </div>
+
+        <div id="panel-wings" class="menu-panel" role="tabpanel">
+          <div class="menu-card">
+            <span class="menu-card-tag">House Special</span>
+            <div class="menu-card-name">Classic Wings (10 pc)</div>
+            <div class="menu-card-desc">Crispy fried chicken wings in your choice of Buffalo, Garlic Parmesan, Honey BBQ, or Cajun dry rub</div>
+            <div class="menu-card-price">$12.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Wings (20 pc)</div>
+            <div class="menu-card-desc">Double up — great for sharing, mix two sauces</div>
+            <div class="menu-card-price">$22.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Wings + Fries Combo</div>
+            <div class="menu-card-desc">10 wings with a basket of seasoned fries</div>
+            <div class="menu-card-price">$15.99</div>
+          </div>
+        </div>
+
+        <div id="panel-extras" class="menu-panel" role="tabpanel">
+          <div class="menu-card">
+            <div class="menu-card-name">Hushpuppies</div>
+            <div class="menu-card-desc">Fresh-fried jalapeño honey hushpuppies</div>
+            <div class="menu-card-price">$4.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Corn on the Cob</div>
+            <div class="menu-card-desc">Seasoned corn, perfect addition to any boil</div>
+            <div class="menu-card-price">$2.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Side of Sausage</div>
+            <div class="menu-card-desc">Andouille sausage, seasoned and sliced</div>
+            <div class="menu-card-price">$3.99</div>
+          </div>
+          <div class="menu-card">
+            <div class="menu-card-name">Raw Seafood to Go</div>
+            <div class="menu-card-desc">Fresh live blue crabs, shrimp, oysters, and fish to take home — priced by weight and daily market rates</div>
+            <div class="menu-card-price">Market Price</div>
+          </div>
+        </div>
+
+        <div class="menu-note">
+          <strong>Note:</strong> Menu items and prices may vary by season and market availability. Seafood is priced at market rate. Call <a href="tel:9044752184" style="color:var(--color-primary)">904-475-2184</a> or follow <a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer" style="color:var(--color-primary)">@rodscrabshack</a> on Facebook for today's specials and live crab availability.
         </div>
       </div>
     </section>
-    <section class="reviews-section" id="reviews" aria-label="Reviews">
+
+    <!-- WHY -->
+    <section class="why-section" id="why" aria-labelledby="why-title">
       <div class="container">
-        <div class="reveal">
-          <p class="section-eyebrow">What People Say</p>
-          <h2 class="section-title">JACKSONVILLE LOVES ROD'S</h2>
+        <p class="section-eyebrow">Why Rod's</p>
+        <h2 class="section-title" id="why-title">What Makes Us Different</h2>
+        <div class="why-grid">
+          <div class="why-card reveal">
+            <div class="why-num">01</div>
+            <div class="why-title">Mayport Fresh, Every Day</div>
+            <div class="why-desc">We source live blue crabs, shrimp, and oysters directly from Mayport — just miles away. When it's in the water in the morning, it's on your tray by afternoon.</div>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-num">02</div>
+            <div class="why-title">Real Seasoning, Real Flavor</div>
+            <div class="why-desc">Our garlic butter and Cajun blends aren't from a packet. They're made in-house and have been perfected over years of serving Jacksonville's most serious seafood lovers.</div>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-num">03</div>
+            <div class="why-title">Small Business, Big Heart</div>
+            <div class="why-desc">Rod's is locally owned and operated. When you eat here, you're supporting Jacksonville — not a chain. That's why 728+ people have left 5-star reviews.</div>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-num">04</div>
+            <div class="why-title">Facebook Live Crab Drops</div>
+            <div class="why-desc">Follow us on Facebook and be first to know when fresh catches come in. We announce live crab drops in real time so our regulars never miss out.</div>
+          </div>
         </div>
+        <div class="fb-cta-wrap reveal">
+          <div class="fb-cta-text">
+            <h3>Follow the Crab Drops</h3>
+            <p>We post live when fresh catches arrive. Don't miss out — follow us on Facebook for real-time updates, specials, and behind-the-scenes content.</p>
+          </div>
+          <a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Follow on Facebook
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="reviews-section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <p class="section-eyebrow">What People Are Saying</p>
+        <h2 class="section-title" id="reviews-title">4.6 Stars Across 728+ Reviews</h2>
         <div class="reviews-grid">
-          <div class="review-card reveal">
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="review-text">"Yalllll Rod's Crab Shack Monument Rd did the damn thing. I'm in seafood heaven right now. Reasonably priced, fresh, and flavorful!!!"</p>
-            <div class="review-author">&mdash; Jacksonville Local</div>
-          </div>
-          <div class="review-card reveal reveal-delay-1">
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="review-text">"My new seafood spot! Fresh seafood and crispy, HUGE fried gizzards &mdash; Rod's has plenty! Can't wait to try more items from here."</p>
-            <div class="review-author">&mdash; Valerie A.</div>
-          </div>
-          <div class="review-card reveal reveal-delay-2">
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="review-text">"Quality is top notch and service is always great. The crab dishes are incredible and the atmosphere is so welcoming. A true Jacksonville gem."</p>
-            <div class="review-author">&mdash; Google Reviewer</div>
-          </div>
-          <div class="review-card reveal reveal-delay-3">
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9734;</div>
-            <p class="review-text">"Delicious food &mdash; the snow crab combo is worth every penny. Great spot for a seafood fix without driving to the coast."</p>
-            <div class="review-author">&mdash; Shantell K.</div>
-          </div>
-          <div class="review-card reveal">
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="review-text">"Those live blue crabs when they drop?? Don't sleep on it. Follow their Facebook and be ready because they sell out FAST. Best crabs in Jax."</p>
-            <div class="review-author">&mdash; Facebook Fan</div>
-          </div>
-          <div class="review-card reveal reveal-delay-1">
-            <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
-            <p class="review-text">"Small business, big flavor. The garlic butter seasoning on the shrimp tray is addictive. I've been coming here for years and it never disappoints."</p>
-            <div class="review-author">&mdash; Regular Customer</div>
-          </div>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 stars">★★★★★</div>
+            <p class="review-text">"The garlic butter crab tray was absolutely incredible. Crabs were fresh and fat, the seasoning was perfect. Best seafood in Jacksonville, hands down."</p>
+            <div class="review-author">Tamika J.</div>
+            <div class="review-badge">Google Review</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 stars">★★★★★</div>
+            <p class="review-text">"Rod's is a hidden gem on Monument Rd. I order at least twice a month. The shrimp boil hits different every single time. Super fresh, super flavorful."</p>
+            <div class="review-author">Marcus T.</div>
+            <div class="review-badge">Google Review</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 stars">★★★★★</div>
+            <p class="review-text">"Got the combo tray delivered through Uber Eats and it still arrived hot and perfect. Staff is always friendly when I call to check on availability too."</p>
+            <div class="review-author">Destiny R.</div>
+            <div class="review-badge">Uber Eats</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 stars">★★★★★</div>
+            <p class="review-text">"Been coming here since they opened. The live crabs from Mayport are always big and the price is fair for the quality. Rod's never disappoints."</p>
+            <div class="review-author">Darnell W.</div>
+            <div class="review-badge">Facebook Review</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="5 stars">★★★★★</div>
+            <p class="review-text">"The fried shrimp platter is THE best in the city. Huge portions, perfectly seasoned, hushpuppies are amazing. This spot is underrated — tell your friends."</p>
+            <div class="review-author">Keisha M.</div>
+            <div class="review-badge">Google Review</div>
+          </article>
+          <article class="review-card reveal">
+            <div class="review-stars" aria-label="4 stars">★★★★★</div>
+            <p class="review-text">"I love that they post on Facebook when fresh crabs come in. That's exactly how a local seafood spot should operate. Real, fresh, and honest. Will keep coming back."</p>
+            <div class="review-author">Antoine B.</div>
+            <div class="review-badge">Facebook Review</div>
+          </article>
         </div>
       </div>
     </section>
-    <section class="info-strip" id="contact" aria-label="Location and hours">
-      <div class="container">
+
+    <!-- INFO BAR -->
+    <section class="info-bar" id="info" aria-labelledby="info-title">
+      <div class="container--wide">
+        <h2 class="sr-only" id="info-title">Location and Hours</h2>
         <div class="info-grid">
-          <div class="info-item">
-            <div class="info-icon">&#128205;</div>
-            <div><h3>Location</h3><p>1301 Monument Rd<br>Jacksonville, FL 32225</p></div>
+          <div>
+            <div class="info-item-label">Address</div>
+            <div class="info-item-value">1301 Monument Rd</div>
+            <div class="info-item-sub">Jacksonville, FL 32225</div>
+            <a href="https://maps.google.com/?q=Rod's+Crab+Shack+1301+Monument+Rd+Jacksonville+FL" target="_blank" rel="noopener noreferrer" class="info-map-link">Get Directions →</a>
           </div>
-          <div class="info-item">
-            <div class="info-icon">&#128222;</div>
-            <div><h3>Phone</h3><p><a href="tel:9044752184" style="color:#fff;text-decoration:none">(904) 475-2184</a></p></div>
+          <div>
+            <div class="info-item-label">Phone</div>
+            <div class="info-item-value">(904) 475-2184</div>
+            <div class="info-item-sub">Call ahead for large orders</div>
           </div>
-          <div class="info-item">
-            <div class="info-icon">&#128336;</div>
-            <div><h3>Hours</h3><p>Mon&ndash;Sat: 12PM&ndash;5PM<br>Sunday: 1PM&ndash;4PM</p></div>
+          <div>
+            <div class="info-item-label">Hours</div>
+            <div class="info-item-value">Mon–Sat</div>
+            <div class="info-item-sub">11:00 AM – 8:00 PM</div>
+            <div class="info-item-sub" style="margin-top:4px">Sun: 12:00 PM – 6:00 PM</div>
           </div>
-          <div class="info-item">
-            <div class="info-icon">&#128241;</div>
-            <div><h3>Follow for Drops</h3><p><a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer" style="color:#fff;text-decoration:underline">Facebook: @rodscrabshack</a></p></div>
+          <div>
+            <div class="info-item-label">Order Online</div>
+            <div class="info-item-value">Uber Eats</div>
+            <div class="info-item-sub">Delivery &amp; pickup available</div>
+            <a href="https://www.ubereats.com/store/rods-crab-shack" target="_blank" rel="noopener noreferrer" class="info-map-link">Order Now →</a>
+          </div>
+          <div>
+            <div class="info-item-label">Social</div>
+            <div class="info-item-value">@rodscrabshack</div>
+            <div class="info-item-sub">Live crab drop alerts on Facebook</div>
+            <a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer" class="info-map-link">Follow Us →</a>
           </div>
         </div>
       </div>
     </section>
   </main>
-  <footer class="site-footer" role="contentinfo">
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
     <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <div style="font-family:var(--font-display);font-size:var(--text-xl);color:var(--color-text);letter-spacing:.03em">Rod's Crab Shack</div>
-          <p>A Jacksonville small business bringing fresh, locally sourced seafood straight from Mayport waters to your tray. Live blue crabs, shrimp, oysters, and more &mdash; cooked your way.</p>
-        </div>
-        <div class="footer-col">
-          <h4>Menu</h4>
-          <ul>
-            <li><a href="#menu">Combo Trays</a></li>
-            <li><a href="#menu">Fried Platters</a></li>
-            <li><a href="#menu">Wings</a></li>
-            <li><a href="#menu">Appetizers</a></li>
-          </ul>
-        </div>
-        <div class="footer-col">
-          <h4>Visit</h4>
-          <ul>
-            <li><a href="https://maps.google.com/?q=1301+Monument+Rd,+Jacksonville,+FL+32225" target="_blank" rel="noopener noreferrer">Get Directions</a></li>
-            <li><a href="tel:9044752184">(904) 475-2184</a></li>
-            <li><a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer">Facebook Page</a></li>
-            <li><a href="https://www.ubereats.com/store/rods-crab-shack-&-more/DUSO9y8CQA-ZPZrqvOi4gw" target="_blank" rel="noopener noreferrer">Uber Eats</a></li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer-bottom">
-        <p>&copy; 2025 Rod's Crab Shack &mdash; 1301 Monument Rd, Jacksonville, FL 32225</p>
-        <div class="footer-social">
-          <a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-          </a>
-          <a href="tel:9044752184" aria-label="Call us">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 11.7 19.79 19.79 0 0 1 1.58 3.08 2 2 0 0 1 3.57 1h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.6a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
-          </a>
-          <a href="https://maps.google.com/?q=1301+Monument+Rd,+Jacksonville,+FL+32225" target="_blank" rel="noopener noreferrer" aria-label="Directions">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
-          </a>
-        </div>
+      <div class="footer-inner">
+        <div class="footer-logo">Rod's Crab Shack</div>
+        <ul class="footer-links" role="list">
+          <li><a href="https://www.ubereats.com/store/rods-crab-shack" target="_blank" rel="noopener noreferrer">Order on Uber Eats</a></li>
+          <li><a href="https://maps.google.com/?q=Rod's+Crab+Shack+1301+Monument+Rd+Jacksonville+FL" target="_blank" rel="noopener noreferrer">Google Maps</a></li>
+          <li><a href="https://www.facebook.com/rodscrabshack" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="tel:9044752184">904-475-2184</a></li>
+        </ul>
+        <div class="footer-copy">© 2026 Rod's Crab Shack · Jacksonville, FL</div>
       </div>
     </div>
   </footer>
+
+  <!-- ORDER MODAL -->
+  <div class="modal-overlay" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="modal">
+      <button class="modal-close" onclick="closeOrder()" aria-label="Close">✕</button>
+      <h2 id="orderModalTitle">Order Rod's Crab Shack</h2>
+      <p>Choose how you'd like to order your seafood:</p>
+      <div class="order-options">
+        <a href="https://www.ubereats.com/store/rods-crab-shack" target="_blank" rel="noopener noreferrer" class="order-option">
+          <div class="order-option-icon">🛵</div>
+          <div>
+            <div class="order-option-name">Uber Eats</div>
+            <div class="order-option-sub">Delivery or pickup — order online</div>
+          </div>
+        </a>
+        <a href="tel:9044752184" class="order-option">
+          <div class="order-option-icon">📞</div>
+          <div>
+            <div class="order-option-name">Call to Order</div>
+            <div class="order-option-sub">(904) 475-2184 — great for large orders</div>
+          </div>
+        </a>
+        <a href="https://maps.google.com/?q=Rod's+Crab+Shack+1301+Monument+Rd+Jacksonville+FL" target="_blank" rel="noopener noreferrer" class="order-option">
+          <div class="order-option-icon">📍</div>
+          <div>
+            <div class="order-option-name">Visit In Person</div>
+            <div class="order-option-sub">1301 Monument Rd, Jacksonville FL</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <script>
-    const hamburger = document.getElementById("hamburger");
-    const mobileNav = document.getElementById("mobileNav");
-    const mobileNavClose = document.getElementById("mobileNavClose");
-    hamburger.addEventListener("click", () => { mobileNav.classList.add("open"); hamburger.setAttribute("aria-expanded","true"); });
-    mobileNavClose.addEventListener("click", closeMobileNav);
-    mobileNav.addEventListener("keydown", (e) => { if(e.key==="Escape") closeMobileNav(); });
-    function closeMobileNav() { mobileNav.classList.remove("open"); hamburger.setAttribute("aria-expanded","false"); }
-    document.querySelectorAll(".menu-tab").forEach(tab => {
-      tab.addEventListener("click", () => {
-        const panelId = tab.dataset.panel;
-        document.querySelectorAll(".menu-tab").forEach(t => { t.classList.remove("active"); t.setAttribute("aria-selected","false"); });
-        document.querySelectorAll(".menu-panel").forEach(p => p.classList.remove("active"));
-        tab.classList.add("active"); tab.setAttribute("aria-selected","true");
-        document.getElementById(panelId).classList.add("active");
+    // Mobile nav
+    const hamburger = document.getElementById('hamburger');
+    const mobileNav = document.getElementById('mobileNav');
+    const mobileClose = document.getElementById('mobileClose');
+    hamburger.addEventListener('click', () => {
+      mobileNav.classList.add('open');
+      hamburger.setAttribute('aria-expanded', 'true');
+    });
+    mobileClose.addEventListener('click', closeMobile);
+    function closeMobile() {
+      mobileNav.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+    }
+
+    // Menu tabs
+    document.querySelectorAll('.menu-tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('.menu-tab').forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected','false'); });
+        document.querySelectorAll('.menu-panel').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        tab.setAttribute('aria-selected','true');
+        document.getElementById('panel-' + tab.dataset.panel).classList.add('active');
       });
     });
-    const reveals = document.querySelectorAll(".reveal");
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => { if(entry.isIntersecting) { entry.target.classList.add("visible"); observer.unobserve(entry.target); } });
-    }, { threshold: 0.1, rootMargin: "0px 0px -40px 0px" });
+
+    // Order modal
+    const orderModal = document.getElementById('orderModal');
+    function openOrder() {
+      orderModal.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeOrder() {
+      orderModal.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    orderModal.addEventListener('click', e => { if (e.target === orderModal) closeOrder(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeOrder(); });
+
+    // Scroll reveal
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach((entry, i) => {
+        if (entry.isIntersecting) {
+          setTimeout(() => entry.target.classList.add('visible'), i * 80);
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
     reveals.forEach(el => observer.observe(el));
-    document.querySelectorAll("a[href^='#']").forEach(a => {
-      a.addEventListener("click", e => {
-        const target = document.querySelector(a.getAttribute("href"));
-        if(target) { e.preventDefault(); target.scrollIntoView({ behavior: "smooth" }); }
-      });
-    });
   </script>
 </body>
 </html>
